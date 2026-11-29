@@ -108,4 +108,10 @@ export const BlogPreviews = [
     published: "01.10.2026",
     image: "adhs.jpg"
   },
+  { route: "artikel",
+    description: "Artikel im online Magazin Gesundheittipps.ch",
+    title: "Beschreibung meines Angebotes in einem Artikel",
+    published: "01.10.2026",
+    image: "artikel.jpg"
+  }
 ]
