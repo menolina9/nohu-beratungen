@@ -7,6 +7,17 @@
 /** @type {TimelineItem[]} */
 export const TimelineItems = [
    {
+    time: "2026",
+    content: [
+      "Zertifizierte ADHS Coach für Erwachsene",
+    
+      "Institut für Körperzentrierte Psychotherapie",
+      "IKP Zürich",
+       
+         
+    ]  
+  },
+  {
     time: " März 2026",
     content: [
       "Diplome:",
